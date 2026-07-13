@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+        
+           
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>EMPLOYEE REGISTRATION FORM
+  </title>
+  <style>body{
+    background-color:#f4f7fb;
+    font-family:Arial, sans-serif;
+}
+
+#tcs{
+    color:white;
+    background-color:#0056b3;
+    padding:15px;
+    border-radius:8px;
+}
+  
+#erf{
+    color:#003366;
+}
+
+#r{
+    color:#555555;
+    font-size:18px;
+}
+
+table
+{
+    background-color:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input, textarea, select{
+    padding:8px;
+    border:1px solid #999;
+    border-radius:5px;
+}
+
+#reg{
+    background-color:#28a745;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#reg:hover{
+    background-color:#218838;
+}
+
+input[type="reset"]{
+    background-color:#dc3545;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}</style>
+</head>
+<body>
+  <center>
+    
+    <h1 id="tcs"><b>ADHI</b><br> TECHNOLOGIES<br><hr></h1>
+    <h1 id="erf">EMPLOYEE REGISTRATION FORM</h1>
+    <br>
+    <b id="r">Requested all employee to fill this form for registration</b>
+  </center>
+  <table>
+    <form onsubmit="regs(event)">
+      <br>
+      <tr>
+        <td>NAME</td><td>: <input type="text" placeholder="ENTER YOUR NAME" required>
+      </td>
+      </tr>
+      <tr>
+        <td>DATE OF BIRTH</td><td>: <input type="date" placeholder="SELET DOB" required></td>
+      </tr>
+      <tr>
+        <td>AGE</td><td>: <input type="number" placeholder="ENTER YOUR AGE" required>
+      </td>
+      </tr>
+      <tr>
+        <td>MOBILE NUMBER</td><td>: <input type="tel" placeholder="ENTER YOUR MOBILE NUMBER"required>
+      </td>
+      </tr>
+      <tr>
+        <td>GENDER</td><td>: MALE<input type="radio" name="gender" >FEMALE<input type="radio" name="gender"required ></td>
+      </tr>
+      <tr>
+        <td>E-MAIL</td><td>: <input type="text" required placeholder="ENTER YOUR EMAIL"</td>
+      </tr>
+      <tr>
+        <td>ADDRESS</td><td>: <textarea rows="5" cols="30" placeholder="ENTER YOUR ADDRESS"required></textarea>
+      </td>
+      </tr>
+      <tr>
+        <td>EXPERIENCE</td><td>: <input type="number" placeholder="ENTER YOUR EXPERIENCE"required></td>
+      </tr>
+        <tr>
+          <td>QUALIFICATION</td><td>: <input type="text" placeholder="ENTER YOUR QUALIFICATION"required></td>
+        </tr>
+      <tr>
+        <td>DATE OF REGISTRATION</td><td>: <input type="date" placeholder="REGISTRATIOM DATE" required></td>
+      </tr>
+      <tr>
+        <td>DEPARTMENT</td><td>: 
+          <select required>
+            <option>HR</option>
+             <option>FINANCE</option>
+             <option>MARKETING</option>
+             <option>SALES</option>
+             <option>IT</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>UPLOADED RESUME</td><td>: <input type="file" ></td>
+      </tr>
+      <tr>
+        <td><br><input type="submit" value="Register" id="reg" onclick="regs()"></td><td><br><input type="reset" value="Reset"></td>
+      </tr>
+    </form>
+  </table>
+</body>
+</html>
+
+<script>
+var reg=document.getElementById("reg")
+function regs(event) {
+   event.preventDefault(); // Runs only after validation succeeds
+    window.location.href = "r.html";
+}
+      
+  </script>
+  
+  
